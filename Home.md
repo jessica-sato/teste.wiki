@@ -1,6 +1,7 @@
 # TOC teste page
 
-[Intro] (#intro)
+# table of content
+1. [Intro] (#intro)
 
 Welcome to the teste wiki!
 ola
