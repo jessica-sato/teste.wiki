@@ -2,10 +2,10 @@
 
 # Table of Contents
 1. [Example](#example)
-2. [Link Use](#links)
-3. [Example2](#example2)
-4. [Third Example](#third-example)
-5. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+ 1. [Link Use](#links)
+2. [Example2](#example2)
+3. [Third Example](#third-example)
+4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
 
 
 ## Example
