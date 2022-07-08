@@ -1,16 +1,17 @@
-# Creating a table of content
+# Table of contents
+1. [Introduction](#introduction)
+2. [Some paragraph](#paragraph1)
+    1. [Sub paragraph](#subparagraph1)
+3. [Another paragraph](#paragraph2)
 
-# Table of Contents
-1. [Example](#example)
- 1. [Link Use](#links)
-2. [Example2](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+## This is the introduction <a name="introduction"></a>
+Some introduction text, formatted in heading 2 style
 
+## Some paragraph <a name="paragraph1"></a>
+The first paragraph text
 
-## Example
-### Link Used
-[stackoverflow](https://stackoverflow.com/questions/11948245/markdown-to-create-pages-and-table-of-contents)
-## Example2
-## Third Example
-## Fourth Example
+### Sub paragraph <a name="subparagraph1"></a>
+This is a sub paragraph, formatted in heading 3 style
+
+## Another paragraph <a name="paragraph2"></a>
+The second paragraph text
