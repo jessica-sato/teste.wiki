@@ -1,6 +1,6 @@
 # Table of contents
 - [Introduction](#introduction)
-- [Some paragraph](#paragraph1)
+- [Someparagraph](#paragraph1)
     - [Sub paragraph](#subparagraph1)
 - [Another paragraph](#paragraph2)
 
